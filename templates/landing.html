@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block content %}
+<header class="nav">
+  <div class="brand">FiscalAI</div>
+  <a class="btn ghost" href="/app">Entrar na plataforma</a>
+</header>
+<main class="hero">
+  <section>
+    <p class="eyebrow">Plataforma fiscal imobiliaria</p>
+    <h1>Apuracao inteligente com simulacao 2026 e governanca real</h1>
+    <p class="lead">Centralize onboarding, classificacao de operacoes, regras versionadas e fechamento por competencia com trilha auditavel.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="/app">Abrir MVP</a>
+      <a class="btn" href="#pilares">Ver pilares tecnicos</a>
+    </div>
+  </section>
+  <aside class="hero-card">
+    <h3>Status operacional hoje</h3>
+    <ul>
+      <li><span>Competencias em revisao</span><strong>2</strong></li>
+      <li><span>Excecoes criticas</span><strong>5</strong></li>
+      <li><span>Cenarios comparados</span><strong>14</strong></li>
+      <li><span>Regras ativas</span><strong>9</strong></li>
+    </ul>
+  </aside>
+</main>
+<section id="pilares" class="pilares">
+  <article>
+    <h4>Baixo custo</h4>
+    <p>FastAPI + motor de regras configuravel com base versionada e execucao local barata.</p>
+  </article>
+  <article>
+    <h4>Resiliencia</h4>
+    <p>Fallback de classificacao, trilha de erro por linha e fechamento com snapshot reproducivel.</p>
+  </article>
+  <article>
+    <h4>Seguranca e governanca</h4>
+    <p>Perfis, auditoria de acao, versionamento de regras e preparacao para homologacao.</p>
+  </article>
+</section>
+{% endblock %}
